@@ -9,7 +9,9 @@ Control, compose for and manage PlaiiinLight lamps on your local network from Cl
 - **Effects** — `lamp_form_prompt`, local `effect_preview` (renders frames as an enlarged PNG in a
   sandbox), validate/compile on the lamp, upload, tunes, copy, local library.
 - **Images** — draw pixel art or a PNG, save, show, label, copy, delete.
-- **Scenes** — capture, write, activate (swarm-aware), copy with script and image, library.
+- **Scenes** — capture, write, activate (swarm-aware), copy with script and image, library; timed
+  scenes (cues, loop, fades), started together on several lamps.
+- **Plays** — start several lamps or swarms with one command, each on a scene or off.
 - **Streaming** — GIFs, PNG frames or a script, live over the lamp's WebSocket.
 - **Firmware** — check and install the newest release, one lamp at a time, checksum-verified.
 
@@ -17,7 +19,7 @@ Destructive actions (delete, overwrite, rename, forget, firmware update) are two
 you a summary and acts only after you say yes. With an AI access key Claude can only do what the
 key's permissions allow.
 
-Skills: compose-effect, draw-image, scenes, fleet-ota, lamp-access. Commands:
+Skills: compose-effect, draw-image, scenes, plays, fleet-ota, lamp-access. Commands:
 `/plaiiin-lamps:lamps` (overview table) and `/plaiiin-lamps:compose <idea> [lamp]`.
 
 ## Requirements
@@ -56,6 +58,7 @@ not part of that, unless you paste a share link into the chat yourself.
   and Windows: `~/.plaiiin/lamps/secrets.json`, readable only by you.
 - `~/.plaiiin/lamps/fleet.json`: the lamps this computer knows (names, addresses, no secrets).
 - `~/.plaiiin/lamps/library/`: effects, images and scenes you saved.
+- `~/.plaiiin/lamps/plays.json`: your Plays.
 
 The server reads the clipboard only when you ask it to add a shared lamp from the clipboard
 (macOS). `effect_preview` runs effect scripts in a separate, permission-restricted Node process.

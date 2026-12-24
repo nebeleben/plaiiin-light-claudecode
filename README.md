@@ -82,12 +82,15 @@ assistant, a key you gave to Claude is not available there, and the other way ro
 - **Effects** — write an effect script, preview it locally as a picture of its first frames, check and compile
   it on the lamp, upload it, tune it, copy it to other lamps, keep a local library.
 - **Images** — draw pixel art or send a PNG, save, show, label, copy, delete.
-- **Scenes** — capture what a lamp shows, edit, activate, copy between lamps.
+- **Scenes** — capture what a lamp shows, edit, activate, copy between lamps. Timed scenes (cues, loop,
+  fades) are written, copied and started together on several lamps in step.
+- **Plays** — name a set of lamps or swarms with a scene (or off) each, and start them all with one
+  command; kept on this computer.
 - **Streaming** — GIFs, PNG frames or a script, live to the lamp.
 - **Firmware** — compare lamps with the newest release and install it, one lamp at a time, with a
   checksum check.
 
-It comes with five skills (compose-effect, draw-image, scenes, fleet-ota, lamp-access) and two
+It comes with six skills (compose-effect, draw-image, scenes, plays, fleet-ota, lamp-access) and two
 commands: `/plaiiin-lamps:lamps` and `/plaiiin-lamps:compose <idea> [lamp]`.
 
 The plugin's server talks to exactly two things:
@@ -106,6 +109,7 @@ states. Lamp keys are not part of that, unless you paste a share link into the c
   `~/.plaiiin/lamps/secrets.json`, readable only by you.
 - `~/.plaiiin/lamps/fleet.json` — the lamps this computer knows. No secrets.
 - `~/.plaiiin/lamps/library/` — effects, images and scenes you saved to the local library.
+- `~/.plaiiin/lamps/plays.json` — your Plays (separate from the apps' Theater).
 
 ## Safety
 
